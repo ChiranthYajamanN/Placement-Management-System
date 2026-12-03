@@ -1,0 +1,7 @@
+=== COMPANY & JOB POSTING MODULE ===
+Company ID: CMP-101
+Company Name: CloudScale Systems
+Role Title: Associate Software Engineer
+Minimum CGPA Required: 7.50
+Allowed Backlogs: 0
+Package (CTC): 12.5 LPA
