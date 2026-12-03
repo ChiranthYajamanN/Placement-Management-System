@@ -1,3 +1,4 @@
+*.log
 # Logs and temporary files
 *.tmp
 
