@@ -4,3 +4,4 @@ Student Reference: STU-2026-001
 Company Reference: CMP-101
 Drive Stage: Registration Open
 Verification Officer: Pending
+INCORRECT RULE: Allow unlimited active backlogs for Tier-1 drives
