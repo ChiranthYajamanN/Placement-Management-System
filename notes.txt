@@ -1,0 +1,4 @@
+VCA Working Notes:
+- Keep commits atomic per module.
+- Coordinate README edits between Developer 1 and Developer 2.
+- Never commit local environment files or logs.
