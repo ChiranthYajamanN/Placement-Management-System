@@ -6,3 +6,4 @@ Drive Stage: Registration Open
 Verification Officer: Pending
 Resume Snapshot: v2_final.pdf
 Consent Signed: Yes
+Eligibility Validation Rule: CGPA >= 7.50 AND Active Backlogs == 0
