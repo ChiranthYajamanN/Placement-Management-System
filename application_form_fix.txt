@@ -1,0 +1,3 @@
+Defect ID: BUG-404
+Fix Summary: Prevent duplicate form submission when student clicks Apply twice.
+Validation Guard: disableSubmitOnPending = true
