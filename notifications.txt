@@ -1,0 +1,3 @@
+=== NOTIFICATION SERVICE ===
+Channel: Email & Campus Portal Push
+Trigger: Shortlist status change & Interview schedule alert
