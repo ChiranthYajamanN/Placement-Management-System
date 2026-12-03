@@ -22,3 +22,6 @@ Attendance Percentage: 91%
 Placement Status: Eligible for Tier-1 Drives
 Eligible Tier: Tier-1 (> 8.0 CGPA)
 Resume Verified: Yes
+
+Portfolio URL: https://github.com/aarav-kulkarni
+LinkedIn Verified: Yes
