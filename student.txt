@@ -25,3 +25,4 @@ Resume Verified: Yes
 
 Portfolio URL: https://github.com/aarav-kulkarni
 LinkedIn Verified: Yes
+Preferred Role: Backend Engineer
