@@ -1,0 +1,24 @@
+=== STUDENT REGISTRATION MODULE ===
+Student ID: STU-2026-001
+Full Name: Aarav Kulkarni
+Department: Computer Science & Engineering
+Batch Year: 2026
+Campus: Main Engineering Campus
+Faculty Advisor: Dr. R. Menon
+Contact Phone: +91-98000-11223
+Email: aarav.kulkarni@college.edu
+
+=== ACADEMIC PROFILE ===
+Current Semester: 7
+CGPA: 8.45
+Active Backlogs: 0
+Core Specialization: Distributed Systems
+Honors Track: Enrolled
+Credits Earned: 148
+Internship Credits: 4
+Attendance Percentage: 91%
+
+=== ELIGIBILITY STATUS ===
+Placement Status: Pending Verification
+Eligible Tier: Unassigned
+Resume Verified: No
