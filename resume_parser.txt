@@ -1,0 +1,2 @@
+Parser Engine: PDF & DOCX Extractor v1
+Skill Matcher: CGPA & Keyword Scorer
